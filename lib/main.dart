@@ -14,13 +14,18 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return 
-    BlocProvider(
-      create: (context) => CounterBloc(),
-      child: 
-      MaterialApp(
-        debugShowCheckedModeBanner: false,
-        home: CounterPage(),
-      ),
-    );
+    // BlocProvider(
+    //   create: (context) => CounterBloc(),
+    //   child: 
+    //   MaterialApp(
+    //     debugShowCheckedModeBanner: false,
+    //     home: CounterPage(),
+    //   ),
+    // );
+    BlocProvider(create: (context) => LoginBloc(),
+    child: MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: LoginPage(),),);
   }
+
 }
